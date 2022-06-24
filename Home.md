@@ -4,3 +4,6 @@ Stays is a clone of popular home/vacation hosting site Airbnb! Users are able to
 
 ## [Database Schema](https://github.com/joshsalcido/stays-app/wiki/Database-Schema)
 Stays PostgresSQL database
+
+## [Feature List](https://github.com/joshsalcido/stays-app/wiki/MVP-Feature-List)
+My basic version of features for Stay
