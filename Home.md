@@ -7,3 +7,6 @@ Stays PostgresSQL database
 
 ## [Feature List](https://github.com/joshsalcido/stays-app/wiki/MVP-Feature-List)
 My basic version of features for Stay
+
+## [Store Shape](https://github.com/joshsalcido/stays-app/wiki/Store-Shape)
+State Shape
