@@ -1,3 +1,25 @@
+## Store Shape v1 Basic Layout
+```
+store = {
+    session: {},
+    spots: {
+        spotId: {
+            spotData,
+            reviews:{
+                reviewId: {
+                        reviewData,
+                        user: {userData for who reviewed}
+                    }
+            },
+            images: {normalizedImageData}
+        },
+        optionalOrderedList: []
+    }
+}
+```
+
+## If Store Shape v1 Basic Layout complete (optional):
+
 ```
 store = {
     session: {},
